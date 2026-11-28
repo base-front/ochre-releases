@@ -3,6 +3,24 @@
     <channel>
         <title>Ochre</title>
         <item>
+            <title>0.3.0</title>
+            <pubDate>Sat, 28 Nov 2026 22:33:15 +0000</pubDate>
+            <link>https://base-front.github.io/ochre-releases/</link>
+            <sparkle:version>184</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Several libraries, a new grid, and a simpler New save.
+
+- Keep more than one library: Settings → Library lets you make a new one, switch between them, or move the one you're using.
+- The grid has a new look: notes and to-dos as outlined cards, names on up to two lines, and *details* on or off. In list view, details shows each link's domain under its title.
+- New save is simpler: the type tabs sit inside the box, images get their own header, and the button says what it adds.
+- Filter the library by type directly from the side panel.
+- Right-click a bookmark in the library to see when it was saved and jump to its folder.
+- Ochre's own icons throughout.
+]]></description>
+            <enclosure url="https://github.com/base-front/ochre-releases/releases/download/v0.3.0/Ochre-0.3.0.dmg" length="12048510" type="application/octet-stream" sparkle:edSignature="EWcEDtoDWtd8OEuzXpaLtyob2C+DmTOm8IZcHvtnoqbn9qjk/3HsBMyadG8gnKsWIh+SfVjvKPaUCPNFs8fuDg=="/>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Thu, 19 Nov 2026 18:23:11 +0000</pubDate>
             <link>https://base-front.github.io/ochre-releases/</link>
@@ -35,20 +53,6 @@
 - Smoother scrolling, especially in big folders and the grid.
 ]]></description>
             <enclosure url="https://github.com/base-front/ochre-releases/releases/download/v0.2.0/Ochre-0.2.0.dmg" length="15274534" type="application/octet-stream" sparkle:edSignature="kWFdI/aWxog/ZGNlNogSPASwUWHglbolWMOM2srGowfPZrvG6h+tLXFyRBfcGkhYUdrdny3KgJM9U161pDRZAw=="/>
-        </item>
-        <item>
-            <title>0.1.2</title>
-            <pubDate>Sun, 08 Nov 2026 22:09:31 +0000</pubDate>
-            <link>https://base-front.github.io/ochre-releases/</link>
-            <sparkle:version>172</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Ochre is now signed and notarized by Apple. Nothing changes in how you use it.
-
-- Opening Ochre for the first time no longer needs a trip to System Settings: macOS just asks once whether to open an app downloaded from the internet.
-- Updates are checked by Apple before they reach you.
-]]></description>
-            <enclosure url="https://github.com/base-front/ochre-releases/releases/download/v0.1.2/Ochre-0.1.2.dmg" length="14466724" type="application/octet-stream" sparkle:edSignature="2HixBtAy3xIjT+3Fv8BxKq2moRJNW2aiDNEB2lj/k6sfaPwv4NLM0c1TfEw0NopnqeWZ8y3Od8JFTgDwOow7DA=="/>
         </item>
     </channel>
 </rss>
