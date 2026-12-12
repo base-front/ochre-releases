@@ -4,19 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ochre</title>
-<link rel="icon" href="icon.png">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <!-- Ochre's look (DockStyle): bg/default, fg/primary, fg/secondary, fg/muted, the compose box
-     and Save (bg/control with fg/inverse, 600); Commit Mono throughout, all lowercase, no bold.
+     and Save (bg/control with fg/inverse); Commit Mono throughout, all lowercase, no bold.
      release.sh fills in the version, its release date and the notes, and puts icon.png (from this folder) and the
      font beside it. -->
 <style>
   @font-face { font-family: "Commit Mono"; src: url("CommitMono-Variable.ttf") format("truetype"); font-weight: 100 900; }
-  :root { color-scheme: dark light;
-          --bg: #161618; --fg: #CAC9CC; --fg2: #A5A5AA; --muted: #7E7E86;
-          --box: #27282B; --control: #A5A5AA; --control-hover: #CAC9CC; --on-control: #161618; }
-  @media (prefers-color-scheme: light) {
-    :root { --bg: #F7F7F8; --fg: #2A2A2E; --fg2: #55555B; --muted: #85858C;
-            --box: #F2F2F4; --control: #55555B; --control-hover: #2A2A2E; --on-control: #FFFFFF; } }
+  :root { color-scheme: dark;
+          --bg: #18191B; --fg: #D6D7DC; --fg2: #B1B3BC; --muted: #797B84;
+          --box: #27282B; --control: #B1B3BC; --control-hover: #D6D7DC; --on-control: #18191B; }
   * { box-sizing: border-box; }
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--fg);
          font: 450 14px/1.6 "Commit Mono", ui-monospace, monospace; text-transform: lowercase;
@@ -26,7 +24,7 @@
   h1 { margin: 0; font-size: 22px; font-weight: 450; text-align: center; }
   .version { margin: 2px 0 28px; color: var(--muted); font-size: 12px; text-align: center; }
   .download { display: flex; align-items: center; justify-content: center; height: 44px; border-radius: 12px;
-              background: var(--control); color: var(--on-control); text-decoration: none; font-weight: 600; font-size: 13px; }
+              background: var(--control); color: var(--on-control); text-decoration: none; font-size: 13px; }
   .download:hover { background: var(--control-hover); }
   h2 { margin: 36px 0 10px; font-size: 12px; font-weight: 450; color: var(--muted); }
   .box { margin: 0; padding: 16px 18px 16px 36px; background: var(--box); border-radius: 12px; color: var(--fg2); }
@@ -45,19 +43,17 @@
 <main>
   <img class="icon" src="icon.png" alt="">
   <h1>ochre</h1>
-  <p class="version">version 0.3.0</p>
-  <a class="download" href="https://github.com/base-front/ochre-releases/releases/download/v0.3.0/Ochre-0.3.0.dmg">download ochre</a>
+  <p class="version">version 0.3.1</p>
+  <a class="download" href="https://github.com/base-front/ochre-releases/releases/download/v0.3.1/Ochre-0.3.1.dmg">download ochre for mac</a>
 
-  <h2>what's new · 28 Nov 2026</h2>
+  <h2>what's new · 12 Dec 2026</h2>
   <div class="box notes">
-    <p>Several libraries, a new grid, and a simpler New save.</p>
+    <p>Undo for batches, to-dos you can tick off with ↩, and copy and paste that keeps your bookmarks intact.</p>
     <ul>
-      <li>Keep more than one library: Settings → Library lets you make a new one, switch between them, or move the one you're using.</li>
-      <li>The grid has a new look: notes and to-dos as outlined cards, names on up to two lines, and <em>details</em> on or off. In list view, details shows each link's domain under its title.</li>
-      <li>New save is simpler: the type tabs sit inside the box, images get their own header, and the button says what it adds.</li>
-      <li>Filter the library by type directly from the side panel.</li>
-      <li>Right-click a bookmark in the library to see when it was saved and jump to its folder.</li>
-      <li>Ochre's own icons throughout.</li>
+      <li>⌘Z in the Queue puts back everything you last archived or moved together, not just the last bookmark.</li>
+      <li>Press ↩ on a to-do to tick it off, and again to open it. The bottom bar shows a checkmark button for it.</li>
+      <li>Group folders from the keyboard: pick folders in the side panel, press ⌘G, and name the new group.</li>
+      <li>Copy several links and notes together and paste them anywhere in Ochre, even into another library, and each stays a link or a note.</li>
     </ul>
   </div>
 
